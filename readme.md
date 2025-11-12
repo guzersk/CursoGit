@@ -10,3 +10,9 @@ Este arquivo é o início de um prgrama.
 #Ideia do projeto
 
 - Criar um codigo que simula uma calculadora
+
+As principais funções serão:
+-soma
+-subtração
+-divisão
+-multiplicação
