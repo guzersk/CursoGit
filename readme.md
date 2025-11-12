@@ -5,6 +5,8 @@
 
 Este é o primeiro arquivo readme do nosso repositório!
 
-Primeira alteração!
+Este arquivo é o início de um prgrama.
 
-Segunda alteração!
+#Ideia do projeto
+
+- Criar um codigo que simula uma calculadora
